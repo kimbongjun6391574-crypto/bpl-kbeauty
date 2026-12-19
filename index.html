@@ -2413,7 +2413,7 @@ body.pd-lock{overflow:hidden}
     pdAdd.classList.toggle("on", on);
     pdCloseBtn.textContent = t("cat.close");
     pdNote.textContent = t("cat.modal.pricenote");
-    var src = IMG[cid] || "";
+    var src = IMG[cid] ? (IMG_BASE + IMG[cid]) : "";
     if (!pdImg) {
       pdImg = document.createElement("img");
       pdImg.id = "pdImg";
