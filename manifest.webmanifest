@@ -1,0 +1,25 @@
+{
+  "name": "K-뷰티 수출 (BPL) — K-Beauty Wholesale & Export",
+  "short_name": "K-뷰티 수출 (BPL)",
+  "description": "BPL K-뷰티(화장품) 도매 중개 수출 — K-Beauty wholesale & export",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#3a0c26",
+  "theme_color": "#64163c",
+  "icons": [
+    {
+      "src": "favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
