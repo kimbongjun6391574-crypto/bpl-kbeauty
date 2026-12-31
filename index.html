@@ -1716,6 +1716,7 @@ body.pd-lock{overflow:hidden}
     v = String(v).toLowerCase().replace(/_/g, "-");
     if (v === "ko" || v === "kr" || v === "ko-kr") return "kr";
     if (v === "en" || v === "en-us" || v === "en-gb") return "en";
+    if (v === "ja" || v === "ja-jp" || v === "jp") return "en";
     if (v === "th" || v === "th-th") return "th";
     if (v === "vi" || v === "vi-vn") return "vi";
     if (v === "zh-tw" || v === "zh-hant" || v === "zh-hant-tw" || v === "zh-hk" || v === "zh" || v === "tw" || v === "zhtw") return "zh-tw";
